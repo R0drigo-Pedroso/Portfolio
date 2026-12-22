@@ -14,7 +14,7 @@ Este é o repositório do meu portfólio, onde apresento meus projetos e habilid
 - **Projetos**: Destaque para os projetos desenvolvidos, com informações sobre cada um e links para acessá-los.
 - **Habilidades**: Lista de habilidades técnicas e competências relevantes.
 - **Formação e Educação**: Detalhes sobre minha formação acadêmica e cursos relevantes.
-- **Contato**: Formulário de contato para facilitar a comunicação com visitantes interessados.
+- **Contato**: Botões de e-mail e WhatsApp.
 
 ## Como Utilizar
 
@@ -24,16 +24,6 @@ Este é o repositório do meu portfólio, onde apresento meus projetos e habilid
 ## Referências
 
 - [RAM MAHESHWARI](https://www.rammaheshwari.com/): Visite meu site para ver mais informações e atualizações.
-
-## Site para manipular Formulários
-
-- [elasticemail](https://app.elasticemail.com/): Um serviço de envio de e-mails para formulários web.
-- [smtpjs](https://smtpjs.com/): Uma solução de formulário hospedada na Netlify.
-- [sweetalert2](https://sweetalert2.github.io/): Uma solução de alert personalizado.
-
-### Video aula de formulario
-
-- [Receive Form Data on Email](https://www.youtube.com/watch?v=IxziwuuaS3c): Envio de formulario.
 
 ## Contribuições
 

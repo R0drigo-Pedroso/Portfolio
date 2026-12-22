@@ -294,3 +294,64 @@ form {
     width: 60%;
   }
 }
+
+/* Cards de projetos profissionais e pessoais */
+.project-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  max-width: 640px;
+  padding: 1.5rem;
+  background: #fff;
+  border: 1px solid #cdd4e9;
+  border-radius: .5rem;
+}
+
+.project-card-meta {
+  margin-bottom: .25rem;
+  font-size: .9rem;
+  color: #56607a;
+}
+
+.project-card-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #192C57;
+}
+
+.project-card-text {
+  font-size: 1rem;
+}
+
+.project-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: auto 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-card .project-card-tags li {
+  margin: 0;
+  padding: .2rem .6rem;
+  font-size: .85rem;
+  font-weight: 600;
+  color: #1257a8;
+  background: #e8f0fa;
+  border-radius: .25rem;
+}
+
+/* Botões de contato */
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
