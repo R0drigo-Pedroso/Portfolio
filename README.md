@@ -1,42 +1,30 @@
-# Portfólio
+# Portfólio de Rodrigo Pedroso
 
-Este é o repositório do meu portfólio, onde apresento meus projetos e habilidades em desenvolvimento web. O portfólio foi construído utilizando HTML, CSS, Bootstrap e JavaScript.
+Site pessoal com meus projetos, experiência e formação: https://r0drigo-pedroso.github.io/Portfolio/
 
-## Características
+HTML, CSS e JavaScript puros, sem etapa de build e sem dependências externas em tempo de execução.
 
-- Layout responsivo e adaptável para diferentes dispositivos.
-- Utilização do Bootstrap para agilizar o desenvolvimento e garantir uma aparência profissional.
-- Interação dinâmica com o uso do JavaScript para melhorar a experiência do usuário.
+## Rodar localmente
 
-## Conteúdo
+Abra o `index.html` no navegador ou sirva a pasta:
 
-- **Página Inicial**: Apresentação breve e objetiva sobre mim e minha experiência.
-- **Projetos**: Destaque para os projetos desenvolvidos, com informações sobre cada um e links para acessá-los.
-- **Habilidades**: Lista de habilidades técnicas e competências relevantes.
-- **Formação e Educação**: Detalhes sobre minha formação acadêmica e cursos relevantes.
-- **Contato**: Botões de e-mail e WhatsApp.
+```bash
+python -m http.server 8000
+```
 
-## Como Utilizar
+## Estrutura
 
-1. Faça o clone deste repositório em sua máquina local.
-2. Abra o arquivo `index.html` no seu navegador para visualizar o portfólio.
+| Arquivo | Função |
+| --- | --- |
+| `index.html` | Todo o conteúdo do site |
+| `404.html` | Página de erro do GitHub Pages |
+| `assets/style.css` | Tokens de cor e tipografia (tema claro e escuro) e layout |
+| `assets/theme.js` | Aplica o tema salvo antes da primeira pintura |
+| `assets/main.js` | Troca de tema, menu no celular e seção atual |
+| `assets/fonts/` | Archivo e IBM Plex Sans, com as licenças OFL |
 
-## Referências
+O diagrama de cada projeto usa a classe `on` nas partes em que trabalhei. Ao alterá-lo, atualize também o texto `.sr` logo acima, lido por leitores de tela.
 
-- [RAM MAHESHWARI](https://www.rammaheshwari.com/): Visite meu site para ver mais informações e atualizações.
+## Publicação
 
-## Contribuições
-
-Contribuições são bem-vindas! Caso queira sugerir melhorias, correções de bugs ou novas funcionalidades, sinta-se à vontade para abrir uma _issue_ ou enviar um _pull request_.
-
-## Contato
-
-- Email: rodrigo.pedrososost@gmail.com
-- LinkedIn: [seu perfil no LinkedIn](https://www.linkedin.com/in/rodrigo-pedros0/)
-- Website: [seuwebsite.com](https://r0drigo-pedroso.github.io/Portfolio/)
-
-Fique à vontade para entrar em contato para discussões, oportunidades de trabalho ou qualquer outra questão relacionada ao portfólio.
-
-## Licença
-
-Este projeto está licenciado sob a Licença MIT. Consulte o arquivo `LICENSE` para obter mais informações.
+O GitHub Pages publica a raiz da branch `main`.

@@ -1,537 +1,260 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Portfólio de Rodrigo Pedroso, desenvolvedor Full Stack em São Paulo. Projetos em React, Next.js, TypeScript, Python, FastAPI e MySQL.">
-
-    <link rel="shortcut icon" href="img/favicon/rodrigo-pedroso-logo.png" type="image/x-icon">
-
-    <title>Rodrigo Pedroso - Desenvolvedor Full Stack</title>
-
-    <link rel="stylesheet" href="./css/estilo.css">
-    <link rel="stylesheet" href="css/animacaoSeta.css">
-    <link rel="stylesheet" href="css/redeSocialLateral.css">
-
-    <link href="./css/bootstrap.min.css" rel="stylesheet">
-
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rodrigo Pedroso | Desenvolvedor Full Stack</title>
+  <meta name="description" content="Portfólio de Rodrigo Pedroso, desenvolvedor Full Stack em São Paulo. Aplicações web em React, Next.js, TypeScript, Python, FastAPI e MySQL.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F3F6FA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17222F" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://r0drigo-pedroso.github.io/Portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Rodrigo Pedroso | Desenvolvedor Full Stack">
+  <meta property="og:description" content="Aplicações web da tela ao banco de dados, dos testes ao deploy.">
+  <meta property="og:url" content="https://r0drigo-pedroso.github.io/Portfolio/">
+  <meta property="og:image" content="https://r0drigo-pedroso.github.io/Portfolio/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rodrigo Pedroso, desenvolvedor Full Stack">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/main.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rodrigo Pedroso",
+    "jobTitle": "Desenvolvedor Full Stack",
+    "url": "https://r0drigo-pedroso.github.io/Portfolio/",
+    "image": "https://r0drigo-pedroso.github.io/Portfolio/assets/img/rodrigo-cafe-680.webp",
+    "worksFor": { "@type": "Organization", "name": "STW Brasil" },
+    "sameAs": ["https://www.linkedin.com/in/rodrigo-pedros0/", "https://github.com/R0drigo-Pedroso"]
+  }
+  </script>
 </head>
-
 <body>
-    <!-- cabeçalho -->
-    <header class="pt-2">
-        <section class="container navbar navbar-expand-lg">
-            <section class="container-fluid">
-                <a href="index.html">
-                    <img class="logoRP" src="img/logo/rodrigo-pedroso-logo.png" alt="Rodrigo pedroso">
-                </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText"
-                    aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="down" viewBox="0 0 20 20"><path d="M10 3.500v13M4.500 11l5.500 5.500 5.500-5.500" fill="none" stroke="currentColor" stroke-width="1.750"/></symbol>
+    <symbol id="out" viewBox="0 0 20 20"><path d="M5 15 15 5M6.500 5H15v8.500" fill="none" stroke="currentColor" stroke-width="1.750"/></symbol>
+  </svg>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-                <!-- Menu de navegação -->
-                <section class="collapse navbar-collapse justify-content-end" id="navbarText">
-                    <nav class="navbar-text">
-                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                            <li class="nav-item">
-                                <a class="nav-link active" aria-current="page" href="#">Home</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#sobreMim">Quem Sou</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#projetos">Projetos</a>
-                            </li>
-                            <li class="nav-item contat">
-                                <a class="nav-link" href="#contato">contato</a>
-                            </li>
-                        </ul>
-                    </nav>
-                    <!-- Final do menu de navegação -->
-                </section>
-            </section>
-        </section>
-    </header>
-    <!-- final do cabeçalho -->
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#inicio">Rodrigo Pedroso</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="nav" aria-label="Principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button class="theme-btn" type="button" aria-label="Usar tema escuro">
+        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.75a7.25 7.25 0 0 1 0 14.5z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </header>
 
-    <main>
-        <section class="hero-start">
-            <div class="rsLateral">
-                <div class="box">
-                    <div class="icon instagram">
-                        <ion-icon name="logo-instagram"></ion-icon>
-                        <a href="https://www.instagram.com/rodrig0.pedros0/" alt="Link para Acessar instagram" target="_blank">
-                            <img src="img/redesSocias/instagram_512.png" alt="">
-                        </a>
-                    </div>
-                </div>
+  <main id="conteudo" tabindex="-1">
+    <section class="hero wrap" id="inicio">
+      <div class="hero-text">
+        <p class="role">Desenvolvedor Full Stack em São Paulo</p>
+        <h1>Da tela ao banco de dados, dos testes ao deploy.</h1>
+        <p class="lead">Sou Rodrigo Pedroso. Na STW Brasil, desenvolvo sozinho duas plataformas web com React, Next.js, Python e FastAPI. Uma delas já está em produção.</p>
+        <div class="actions">
+          <a class="btn btn-main to-down" href="#projetos"><span class="btn-t">Ver projetos</span><span class="btn-i" aria-hidden="true"><svg><use href="#down"/></svg><svg><use href="#down"/></svg></span></a>
+          <a class="btn btn-alt" href="https://github.com/R0drigo-Pedroso"><span class="btn-t">Abrir GitHub</span><span class="btn-i" aria-hidden="true"><svg><use href="#out"/></svg><svg><use href="#out"/></svg></span></a>
+        </div>
+      </div>
 
-                <div class="box">
-                    <div class="icon whatsapp">
-                        <ion-icon name="logo-whatsapp"></ion-icon>
-                        <a href="https://wa.me/5511987618534?text=Ol%C3%A1%21+Seja+bem-vindo%21+Estou+%C3%A0+disposi%C3%A7%C3%A3o+para+ajudar+no+que+precisar.+Se+voc%C3%AA+tem+alguma+pergunta%2C+deseja+discutir+um+projeto+ou+simplesmente+bater+um+papo%2C+%C3%A9+s%C3%B3+me+chamar+no+WhatsApp.+Estou+ansioso+para+te+conhecer+e+iniciar+uma+conversa+produtiva%21"
-                            alt="Link para Acessar WhatsApp" target="_blank">
-                            <img src="img/redesSocias/whatsapp_512.png" alt="">
-                        </a>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="icon facebook">
-                        <ion-icon name="logo-facebook"></ion-icon>
-                        <a href="https://www.facebook.com/profile.php?id=100089821968176&mibextid=JRoKGi" target="_blank">
-                            <img src="img/redesSocias/facebook_512.png" alt="">
-                        </a>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="icon linkedin">
-                        <ion-icon name="logo-linkedin"></ion-icon>
-                        <a href="https://www.linkedin.com/in/rodrigo-pedros0/" alt="Link para Acessar LinkedIn" target="_blank">
-                            <img src="img/redesSocias/linkedin_512.png" alt="">
-                        </a>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="icon github">
-                        <ion-icon name="logo-github"></ion-icon>
-                        <a target="_blank" href="https://github.com/R0drigo-Pedroso">
-                            <img src="img/redesSocias/github_512.png" alt="">
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <section class="text-center p-2">
-                <h1 class="display-4 fw-bold text-body-emphasis text-uppercase">Oi, meu nome é Rodrigo Pedroso</h1>
-                <div class="col-lg-6 mx-auto">
-                    <p class="lead my-4">
-                        Desenvolvedor Full Stack com mais de 3 anos de experiência. Crio aplicações web de ponta a ponta:
-                        da tela ao banco de dados, dos testes ao deploy.
-                    </p>
-
-                    <a href="#projetos">
-                        <button type="button" class="btn btn-lg text-uppercase colors-primary mt-5">Projetos</button>
-                    </a>
-
-                </div>
-                <a href="#sobreMim">
-                    <div class="container-seta">
-                        <div class="chevron"></div>
-                        <div class="chevron"></div>
-                        <div class="chevron"></div>
-                    </div>
-                </a>
-            </section>
-        </section>
-        <!-- Quem sou - Sobre mim -->
-        <div id="sobreMim"></div>
-        <section class="container about-block-info-title pt-5">
-            <section class="text-center">
-                <h2 class="display-6 fw-bold text-body-emphasis text-uppercase">Quem Sou</h2>
-                <svg xmlns="http://www.w3.org/2000/svg" width="175" height="5" viewBox="0 0 175 5">
-                    <line id="Linha_4" data-name="Linha 4" x2="170" transform="translate(2.5 2.5)" fill="none" stroke="#cdd4e9" stroke-linecap="round"
-                        stroke-width="3" />
-                </svg>
-                <div class="col-lg-6 mx-auto">
-                    <p class="lead my-3">
-                        Neste espaço, você terá acesso a detalhes adicionais sobre quem sou, as atividades que desempenho e, sobretudo, às
-                        minhas
-                        competências atuais, especialmente no âmbito da programação e tecnologia.
-                    </p>
-                </div>
-            </section>
-
-            <!-- Dois bloco de informação -->
-            <section class="col d-lg-flex about-block-info">
-                <section class="col col-md-12 col-lg-6 order-md-2 about-block-info-1 px-lg-4">
-
-                    <h4 class="fw-bold text-body-emphasis my-3">Unindo Paixão e Tecnologia!</h4>
-
-                    <p>
-                        Olá! Sou desenvolvedor Full Stack e moro em São Paulo. Na STW Brasil, desenvolvo aplicações web de ponta a ponta, com React,
-                        Next.js e TypeScript no front-end e Python, FastAPI e MySQL no back-end.
-                    </p>
-
-                    <p>
-                        Sou comunicativo, criativo e curioso, e gosto de me manter atualizado. Curso Engenharia de Software na Estácio e sou técnico em
-                        Informática para Internet pelo Senac.
-                    </p>
-
-                    <p>
-                        Tenho uma forte crença na importância da tecnologia para melhorar a vida das pessoas. Acredito que a UX pode ser uma
-                        ferramenta poderosa para tornar a tecnologia mais acessível e inclusiva.
-                    </p>
-
-                    <p>
-                        Estou sempre pronto para ajudar outras pessoas a aprender e crescer na área de tecnologia. Acredito que o conhecimento
-                        deve
-                        ser compartilhado e que todos têm o potencial de se tornarem excelentes desenvolvedores.
-                    </p>
-
-                    <a href="#contato">
-                        <button type="button" class="btn btn-lg text-uppercase btn-home-saiba-mais">Contato</button>
-                    </a>
-
-                </section>
-
-                <section class="col col-md-12 col-lg-6 order-md-2 about-block-info-2 px-lg-4">
-
-                    <h4 class="fw-bold text-body-emphasis my-3">Minhas habilidades</h4>
-
-                    <div class="about-block-info-skills">
-                        <div class="text-capitalize">React</div>
-                        <div class="text-capitalize">Next.js</div>
-                        <div class="text-capitalize">TypeScript</div>
-                        <div class="text-capitalize">JavaScript</div>
-                        <div class="text-capitalize">Tailwind CSS</div>
-                        <div class="text-capitalize">Bootstrap</div>
-                        <div class="text-capitalize">HTML</div>
-                        <div class="text-capitalize">CSS</div>
-                        <div class="text-capitalize">Python</div>
-                        <div class="text-capitalize">FastAPI</div>
-                        <div class="text-capitalize">SQLAlchemy</div>
-                        <div class="text-capitalize">MySQL</div>
-                        <div class="text-capitalize">Redis</div>
-                        <div class="text-capitalize">Firebase</div>
-                        <div class="text-capitalize">Docker</div>
-                        <div class="text-capitalize">GitHub Actions</div>
-                        <div class="text-capitalize">Pytest</div>
-                        <div class="text-capitalize">Vitest</div>
-                        <div class="text-capitalize">Playwright</div>
-                        <div class="text-capitalize">Git</div>
-                        <div class="text-capitalize">Linux</div>
-                        <div class="text-capitalize">Figma</div>
-                    </div>
-                </section>
-            </section>
-            <!-- Final Quem sou - Sobre mim -->
-
-            <!-- Cards de Projetos -->
-            <div id="projetos"></div>
-            <section class="container about-block-info-title pt-5">
-                <section class="text-center">
-                    <h2 class="display-6 fw-bold text-body-emphasis text-uppercase">Projetos</h2>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="175" height="5" viewBox="0 0 175 5">
-                        <line id="Linha_4" data-name="Linha 4" x2="170" transform="translate(2.5 2.5)" fill="none" stroke="#cdd4e9"
-                            stroke-linecap="round" stroke-width="3" />
-                    </svg>
-                    <div class="col-lg-6 mx-auto">
-                        <p class="lead my-4">
-                            Projetos profissionais, pessoais e de estudo, com as tecnologias usadas em cada um.
-                        </p>
-                    </div>
-                </section>
-                <!-- Final do titulo dos trabalhos -->
-
-                <section class="pt-5">
-                    <h3 class="fw-bold text-body-emphasis">Projetos profissionais</h3>
-                    <p>Sistemas desenvolvidos na STW Brasil. O código é privado, por isso não há link.</p>
-                    <div class="project-cards">
-                        <article class="project-card">
-                            <p class="project-card-meta">2026 – atual · STW Brasil</p>
-                            <h4 class="project-card-title">Plataforma de Auditoria ISO 27001</h4>
-                            <p class="project-card-text">Aplicação completa para auditoria de conformidade: 23 telas, API REST, relatórios em PDF, mensagens em tempo real e testes automatizados. Único desenvolvedor.</p>
-                            <ul class="project-card-tags" aria-label="Tecnologias">
-                                <li>Next.js</li>
-                                <li>React</li>
-                                <li>TypeScript</li>
-                                <li>Tailwind CSS</li>
-                                <li>Python</li>
-                                <li>FastAPI</li>
-                                <li>MySQL</li>
-                                <li>Docker</li>
-                            </ul>
-                        </article>
-                        <article class="project-card">
-                            <p class="project-card-meta">2026 – atual · STW Brasil</p>
-                            <h4 class="project-card-title">Plataforma de Licenciamento de Software</h4>
-                            <p class="project-card-text">Sistema em produção para gestão e ativação de licenças: API, painel administrativo e cliente desktop. Único desenvolvedor.</p>
-                            <ul class="project-card-tags" aria-label="Tecnologias">
-                                <li>Next.js</li>
-                                <li>React</li>
-                                <li>TypeScript</li>
-                                <li>Python</li>
-                                <li>FastAPI</li>
-                                <li>MySQL</li>
-                            </ul>
-                        </article>
-                        <article class="project-card">
-                            <p class="project-card-meta">2024 · STW Brasil</p>
-                            <h4 class="project-card-title">Votação Eletrônica: versão em React</h4>
-                            <p class="project-card-text">Front-end de eleições para entidades sindicais: acesso do eleitor, escolha de candidatos e confirmação do voto, integrado a uma API REST.</p>
-                            <ul class="project-card-tags" aria-label="Tecnologias">
-                                <li>React</li>
-                                <li>Vite</li>
-                                <li>Axios</li>
-                            </ul>
-                        </article>
-                        <article class="project-card">
-                            <p class="project-card-meta">2024 – 2025 · STW Brasil</p>
-                            <h4 class="project-card-title">Assembleias Online</h4>
-                            <p class="project-card-text">Front-end do módulo de assembleias, com áreas de administração e de participante. Também escrevi os requisitos e fluxos funcionais.</p>
-                            <ul class="project-card-tags" aria-label="Tecnologias">
-                                <li>React</li>
-                                <li>Vite</li>
-                                <li>Axios</li>
-                            </ul>
-                        </article>
-                        <article class="project-card">
-                            <p class="project-card-meta">2024 · STW Brasil</p>
-                            <h4 class="project-card-title">Votação Eletrônica: primeira versão</h4>
-                            <p class="project-card-text">Primeira versão das telas de votação, em páginas responsivas integradas a uma API REST.</p>
-                            <ul class="project-card-tags" aria-label="Tecnologias">
-                                <li>HTML</li>
-                                <li>CSS</li>
-                                <li>Bootstrap</li>
-                                <li>JavaScript</li>
-                                <li>jQuery</li>
-                            </ul>
-                        </article>
-                        <article class="project-card">
-                            <p class="project-card-meta">2025 · STW Brasil</p>
-                            <h4 class="project-card-title">Site Institucional em Três Idiomas</h4>
-                            <p class="project-card-text">Site institucional em português, inglês e espanhol, com troca de idioma e animações de rolagem.</p>
-                            <ul class="project-card-tags" aria-label="Tecnologias">
-                                <li>React</li>
-                                <li>Vite</li>
-                            </ul>
-                        </article>
-                        <article class="project-card">
-                            <p class="project-card-meta">2024 · STW Brasil</p>
-                            <h4 class="project-card-title">Banco Digital Fictício</h4>
-                            <p class="project-card-text">Front-end de um banco digital fictício, usado como ambiente de prática em cursos de segurança.</p>
-                            <ul class="project-card-tags" aria-label="Tecnologias">
-                                <li>React</li>
-                                <li>Vite</li>
-                                <li>Tailwind CSS</li>
-                            </ul>
-                        </article>
-                    </div>
-                </section>
-
-                <section class="pt-5">
-                    <h3 class="fw-bold text-body-emphasis">Projeto pessoal</h3>
-                    <p>Projeto recente, com código em repositório privado.</p>
-                    <div class="project-cards">
-                        <article class="project-card">
-                            <p class="project-card-meta">2026 · Projeto pessoal</p>
-                            <h4 class="project-card-title">Code Connect</h4>
-                            <p class="project-card-text">Monorepo com front-end em React e API em NestJS, com testes automatizados e auditoria de acessibilidade WCAG 2.2 AA.</p>
-                            <ul class="project-card-tags" aria-label="Tecnologias">
-                                <li>React</li>
-                                <li>TypeScript</li>
-                                <li>Vite</li>
-                                <li>NestJS</li>
-                                <li>Vitest</li>
-                                <li>Playwright</li>
-                            </ul>
-                        </article>
-                    </div>
-                </section>
-
-                <section class="pt-5">
-                    <h3 class="fw-bold text-body-emphasis">Projetos de formação e estudo</h3>
-                </section>
-
-                <!-- Janela de cada cards -->
-                <section class="album py-5">
-                    <div class="row featurette my-5 d-flex align-items-center">
-                        <div class="col-md-5 order-md-1 project-album-img projet-One">
-                        </div>
-                        <div class="col-md-7 order-md-2 py-5 px-lg-5">
-                            <h2 class="featurette-heading fw-normal lh-1">Agencia Colors</h2>
-                            <p class="lead">
-                                Desenvolvi um projeto cativante no curso de Informática para Internet do Senac Penha, destacando o uso criativo de
-                                HTML e CSS, com ênfase no efeito parallax para uma experiência do usuário envolvente. Sob a orientação do Professor
-                                Klaibert Miranda, pude aplicar meus conhecimentos de forma prática, garantindo máxima legibilidade.
-                            </p>
-
-                            <a href="pages/projectOne.html">
-                                <button type="button" class="btn btn-lg text-uppercase btn-home-saiba-mais mt-2">Saiba Mais</button>
-                            </a>
-
-                        </div>
-                    </div>
-
-                    <div class="row featurette my-5 d-flex align-items-center">
-                        <div class="col-md-5 order-md-1 project-album-img projet-Two">
-                        </div>
-                        <div class="col-md-7 order-md-2 py-5 px-lg-5">
-                            <h2 class="featurette-heading fw-normal lh-1">ChocoNaty</h2>
-                            <p class="lead">
-                                ChocoNaty apresenta um site de confeitaria destacando bolos e doces temáticos. Utilizando HTML, CSS,
-                                Bootstrap e JavaScript, garantimos uma interface atrativa e responsiva, promovendo personalização e interatividade.
-                                Delicie-se com nossas criações em momentos especiais - faça seu pedido e adoce sua celebração ao nos contatar!
-                            </p>
-
-                            <a href="pages/projectTwo.html">
-                                <button type="button" class="btn btn-lg text-uppercase btn-home-saiba-mais mt-2">Saiba Mais</button>
-                            </a>
-
-                        </div>
-                    </div>
-
-                    <div class="row featurette my-5 d-flex align-items-center">
-                        <div class="col-md-5 order-md-1 project-album-img projet-Three">
-                        </div>
-                        <div class="col-md-7 order-md-2 py-5 px-lg-5">
-                            <h2 class="featurette-heading fw-normal lh-1">Fala no Mic</h2>
-                            <p class="lead">
-                                Dedicamos nossa plataforma ao universo hip-hop, reunindo eventos, artistas e fãs em um único espaço. Valorizamos a
-                                cultura e fortalecemos a comunidade por meio de experiências autênticas e únicas.
-                            </p>
-
-                            <a href="pages/projectThree.html">
-                                <button type="button" class="btn btn-lg text-uppercase btn-home-saiba-mais mt-2">Saiba Mais</button>
-                            </a>
-
-                        </div>
-                    </div>
-
-                    <div class="row featurette my-5 d-flex align-items-center">
-                        <div class="col-md-5 order-md-1 project-album-img projet-Four">
-                        </div>
-                        <div class="col-md-7 order-md-2 py-5 px-lg-5">
-                            <h2 class="featurette-heading fw-normal lh-1">PetsAmore</h2>
-                            <p class="lead">
-                                Conecte-se através de nossa plataforma web dedicada à doação de animais de estimação, unindo aqueles interessados em
-                                adotar e doar, promovendo o bem-estar animal.
-                            </p>
-
-                            <a href="pages/projectFour.html">
-                                <button type="button" class="btn btn-lg text-uppercase btn-home-saiba-mais mt-2">Saiba Mais</button>
-                            </a>
-
-                        </div>
-                    </div>
-
-                    <div class="row featurette my-5 d-flex align-items-center">
-                        <div class="col-md-5 order-md-1 project-album-img projet-Five">
-                        </div>
-                        <div class="col-md-7 order-md-2 py-5 px-lg-5">
-                            <h2 class="featurette-heading fw-normal lh-1">ColaJob</h2>
-                            <p class="lead">
-                                Explore nossa plataforma gratuita para contratar programadores. Crie projetos, divulgue vagas e descubra talentos para
-                                fortalecer sua equipe.
-                            </p>
-
-                            <a href="pages/projectFive.html">
-                                <button type="button" class="btn btn-lg text-uppercase btn-home-saiba-mais mt-2">Saiba Mais</button>
-                            </a>
-
-                        </div>
-
-                    </div>
-                </section>
-                <!--final de cada janela carts  -->
-            </section>
-        </section>
-    </main>
-
-    <!-- Contact -->
-    <div id="contato"></div>
-    <section class="about-block-info-title contat-form">
-        <section class="text-center pt-5">
-            <h2 class="display-6 fw-bold text-body-emphasis text-uppercase">Contato</h2>
-            <svg xmlns="http://www.w3.org/2000/svg" width="175" height="5" viewBox="0 0 175 5">
-                <line id="Linha_4" data-name="Linha 4" x2="170" transform="translate(2.5 2.5)" fill="none" stroke="#cdd4e9" stroke-linecap="round"
-                    stroke-width="3" />
-            </svg>
-            <div class="col-lg-6 mx-auto">
-                <p class="lead mt-4">
-                    Fale comigo por e-mail ou WhatsApp.
-                </p>
-            </div>
-        </section>
-        <!-- Final do titulo dos trabalhos -->
-
-        <section class="container py-5 contact-actions">
-            <a class="btn btn-lg btn-home-saiba-mais" href="mailto:rodrigo.pedroso@live.com?subject=Contato%20pelo%20portf%C3%B3lio">
-                <i class="bi bi-envelope-fill" aria-hidden="true"></i> Enviar e-mail
-            </a>
-            <a class="btn btn-lg btn-home-saiba-mais" href="https://wa.me/5511987618534" target="_blank" rel="noopener">
-                <i class="bi bi-whatsapp" aria-hidden="true"></i> Chamar no WhatsApp
-            </a>
-        </section>
+      <div class="stack" role="group" aria-label="Camadas de uma aplicação e as tecnologias que uso em cada uma">
+        <dl class="stack-core">
+          <div class="layer"><dt>Tela</dt><dd>React, Next.js, TypeScript</dd></div>
+          <div class="layer"><dt>API</dt><dd>Python, FastAPI</dd></div>
+          <div class="layer"><dt>Banco</dt><dd>MySQL, Redis</dd></div>
+        </dl>
+        <dl class="stack-side"><div><dt>Testes</dt><dd>pytest, Vitest, Playwright</dd></div></dl>
+        <dl class="stack-base"><div><dt>Deploy</dt><dd>Docker, GitHub Actions, Nginx, Linux</dd></div></dl>
+      </div>
     </section>
 
-    <!-- Final Contact -->
+    <section class="section wrap" id="projetos">
+      <div class="head">
+        <h2>Projetos</h2>
+        <p>O diagrama ao lado de cada projeto mostra, em azul, as partes em que trabalhei. Os sistemas da STW Brasil têm código privado, por isso não há link para eles.</p>
+      </div>
 
-    <footer class="py-5">
-        <div class="container pt-5">
-            <div class="fotter-block-info">
-                <div class="col-6">
-                    <h2 class="featurette-heading fw-normal lh-1 pb-3">Rodrigo Pedroso</h2>
-                    <p>
-                        Desenvolvedor Full Stack: React, Next.js e TypeScript no front-end, Python, FastAPI e MySQL no back-end.
-                    </p>
-                </div>
-
-                <div class="col-6 text-end">
-                    <h2 class="featurette-heading fw-normal lh-1 pb-3">Redes Sociais</h2>
-                    <ul class="list-inline">
-
-                        <li class="list-inline-item">
-                            <a href="https://www.instagram.com/rodrig0.pedros0/" class="text-light  m-auto" target="_blank">
-                                <i class="bi bi-instagram fs-4"></i>
-                            </a>
-                        </li>
-
-                        <li class="list-inline-item">
-                            <a href="https://wa.me/5511987618534?text=Ol%C3%A1%21+Seja+bem-vindo%21+Estou+%C3%A0+disposi%C3%A7%C3%A3o+para+ajudar+no+que+precisar.+Se+voc%C3%AA+tem+alguma+pergunta%2C+deseja+discutir+um+projeto+ou+simplesmente+bater+um+papo%2C+%C3%A9+s%C3%B3+me+chamar+no+WhatsApp.+Estou+ansioso+para+te+conhecer+e+iniciar+uma+conversa+produtiva%21"
-                                class="text-light m-auto" target="_blank">
-                                <i class="bi bi-whatsapp fs-4"></i>
-                            </a>
-                        </li>
-
-                        <li class="list-inline-item">
-                            <a href="https://www.facebook.com/profile.php?id=100089821968176&mibextid=JRoKGi" class="text-light m-auto"
-                                target="_blank">
-                                <i class="bi bi-facebook fs-4"></i>
-                            </a>
-                        </li>
-
-                        <li class="list-inline-item">
-                            <a href="https://www.linkedin.com/in/rodrigo-pedros0/" class="text-light m-auto" target="_blank">
-                                <i class="bi bi-linkedin fs-4"></i>
-                            </a>
-                        </li>
-
-                        <li class="list-inline-item">
-                            <a href="https://github.com/R0drigo-Pedroso" class="text-light m-auto" target="_blank">
-                                <i class="bi bi-github fs-4"></i>
-                            </a>
-                        </li>
-
-                        <li class="list-inline-item">
-                            <a href="mailto:rodrigo.pedroso@live.com?subject=Contato Portfólio" class="text-light m-auto">
-                                <i class="bi bi-envelope-fill fs-4"></i>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="text-center py-4 mt-4 border-top">
-                <p>© 2026 <a href="#" class="text-decoration-none text-white">Rodrigo Pedroso</a></p>
-            </div>
+      <article class="project major">
+        <div class="p-main">
+          <p class="meta">STW Brasil, setembro de 2026 até hoje</p>
+          <h3>Plataforma de auditoria ISO 27001</h3>
+          <p>Reúne em um só sistema o trabalho de uma auditoria de conformidade. Sou o único desenvolvedor: fiz a interface, a API e o banco de dados, com controle de acesso por perfil, mensagens em tempo real e relatórios em PDF. Desenvolvo com apoio de IA e reviso cada mudança.</p>
+          <dl class="facts">
+            <div><dt>telas no front-end</dt><dd>23</dd></div>
+            <div><dt>testes automatizados</dt><dd>+2.400</dd></div>
+            <div><dt>de cobertura no back-end</dt><dd>97,5%</dd></div>
+          </dl>
+          <p class="tech">Next.js, React, TypeScript, Tailwind CSS, Python, FastAPI, SQLAlchemy, MySQL, Docker, GitHub Actions</p>
         </div>
-    </footer>
+        <div class="cut">
+          <p class="sr">Partes em que trabalhei: tela, API, banco, testes e deploy.</p>
+          <div class="cut-in" aria-hidden="true"><i class="on">Tela</i><i class="on">API</i><i class="on">Banco</i><i class="on side">Testes</i><i class="on base">Deploy</i></div>
+        </div>
+      </article>
 
-    <script src="js/animacaoMaquinaDeEscrever.js"></script>
+      <article class="project major">
+        <div class="p-main">
+          <p class="meta">STW Brasil, janeiro de 2026 até hoje <span class="tag">Em produção</span></p>
+          <h3>Plataforma de licenciamento de software forense</h3>
+          <p>Controla as licenças de um software forense e a ativação delas. Também sou o único desenvolvedor: fiz a API, o painel administrativo e o cliente desktop, com autenticação corporativa, trilha de auditoria e monitoramento.</p>
+          <p class="tech">Next.js, TypeScript, Python, FastAPI, MySQL, pytest, Playwright, Prometheus, Grafana</p>
+        </div>
+        <div class="cut">
+          <p class="sr">Partes em que trabalhei: tela, API, banco, testes e deploy.</p>
+          <div class="cut-in" aria-hidden="true"><i class="on">Tela</i><i class="on">API</i><i class="on">Banco</i><i class="on side">Testes</i><i class="on base">Deploy</i></div>
+        </div>
+      </article>
 
-    <script src="js/bootstrap.bundle.min.js"></script>
+      <article class="project major">
+        <div class="p-main">
+          <p class="meta">Desafio técnico, setembro de 2026 <span class="tag">Demo pública</span></p>
+          <h3>O relatório que errava por bilhões</h3>
+          <p>O desafio trazia um painel de mídia com números errados e uma documentação que não batia com a API. O painel somava os mesmos eventos várias vezes e lia milionésimos de real como reais. Encontrei as divergências, refiz o cálculo em uma nova API e publiquei o relatório corrigido, com testes automatizados.</p>
+          <dl class="fix">
+            <div><dt>Investimento no painel original</dt><dd class="wrong">R$&nbsp;33.302.865.240,00</dd></div>
+            <div><dt>Total consolidado no meu relatório</dt><dd>R$&nbsp;70.056,46</dd></div>
+          </dl>
+          <p class="note">Dados simulados, fornecidos pelo desafio. A demo mostra primeiro o painel original, com o erro, e abaixo o corrigido.</p>
+          <p class="tech">Next.js 16, React 19, TypeScript, Tailwind CSS 4, Vitest, Vercel</p>
+          <a class="btn btn-main" href="https://growper-teste.vercel.app"><span class="btn-t">Abrir a demo do relatório</span><span class="btn-i" aria-hidden="true"><svg><use href="#out"/></svg><svg><use href="#out"/></svg></span></a>
+        </div>
+        <div class="cut">
+          <p class="sr">Partes em que trabalhei: tela, API, testes e deploy.</p>
+          <div class="cut-in" aria-hidden="true"><i class="on">Tela</i><i class="on">API</i><i>Banco</i><i class="on side">Testes</i><i class="on base">Deploy</i></div>
+        </div>
+      </article>
 
+      <h3 class="more">Outros trabalhos</h3>
 
+      <article class="project">
+        <div class="p-main">
+          <p class="meta">STW Brasil, 2024 a 2025</p>
+          <h4>Votação eletrônica e assembleias</h4>
+          <p>Front-ends de votação e de assembleias online, integrados a uma API em ASP.NET. Também escrevi os requisitos e os fluxos do módulo de assembleias.</p>
+          <p class="tech">React, Vite, Axios</p>
+        </div>
+        <div class="cut">
+          <p class="sr">Parte em que trabalhei: tela.</p>
+          <div class="cut-in" aria-hidden="true"><i class="on">Tela</i><i>API</i><i>Banco</i><i class="side">Testes</i><i class="base">Deploy</i></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="p-main">
+          <p class="meta">STW Brasil, 2024 a 2025</p>
+          <h4>Site em três idiomas e banco digital fictício</h4>
+          <p>Site institucional em português, inglês e espanhol, e o front-end de um banco fictício usado em cursos de segurança.</p>
+          <p class="tech">React, Vite, Tailwind CSS</p>
+        </div>
+        <div class="cut">
+          <p class="sr">Parte em que trabalhei: tela.</p>
+          <div class="cut-in" aria-hidden="true"><i class="on">Tela</i><i>API</i><i>Banco</i><i class="side">Testes</i><i class="base">Deploy</i></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="p-main">
+          <p class="meta">Projeto de curso na Alura, dezembro de 2026 <span class="tag">Em andamento</span></p>
+          <h4>Code Connect</h4>
+          <p>Projeto que desenvolvo no curso AI Native Software Engineering. Até agora, fiz as telas de login e cadastro com componentes reutilizáveis e auditoria automática de acessibilidade (WCAG 2.2 AA). A API em NestJS ainda está na estrutura inicial.</p>
+          <p class="tech">React 19, TypeScript, Vite, Tailwind CSS, Vitest, Playwright, axe</p>
+        </div>
+        <div class="cut">
+          <p class="sr">Partes em que trabalhei: tela e testes.</p>
+          <div class="cut-in" aria-hidden="true"><i class="on">Tela</i><i>API</i><i>Banco</i><i class="on side">Testes</i><i class="base">Deploy</i></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section wrap" id="experiencia">
+      <div class="head"><h2>Experiência e formação</h2></div>
+      <ol class="rows">
+        <li>
+          <p class="when">Março de 2024 até hoje</p>
+          <div><h3>STW Brasil</h3><p class="job">Desenvolvedor Front-End, com atuação Full Stack</p>
+          <p>Comecei com front-ends de votação eletrônica, sites e landing pages. Em 2026 passei a desenvolver plataformas completas, da interface ao deploy.</p></div>
+        </li>
+        <li>
+          <p class="when">Julho de 2023 a janeiro de 2024</p>
+          <div><h3>Need Token</h3><p class="job">Desenvolvedor de Aplicativos (Low-code)</p>
+          <p>Desenvolvi aplicativos com FlutterFlow e Firebase, da análise de requisitos aos testes, em equipe ágil e com code review.</p></div>
+        </li>
+        <li>
+          <p class="when">Fevereiro de 2026 até hoje</p>
+          <div><h3>Universidade Estácio de Sá</h3><p class="job">Bacharelado em Engenharia de Software, em andamento</p></div>
+        </li>
+        <li>
+          <p class="when">Novembro de 2021 a fevereiro de 2023</p>
+          <div><h3>Senac Penha</h3><p class="job">Técnico em Informática para Internet</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section wrap" id="tecnologias">
+      <div class="head"><h2>Tecnologias e forma de trabalho</h2></div>
+      <div class="two">
+        <dl class="tools">
+          <div><dt>Front-end</dt><dd>React, Next.js, TypeScript, JavaScript, Tailwind CSS</dd></div>
+          <div><dt>Back-end</dt><dd>Python, FastAPI, SQLAlchemy, APIs REST</dd></div>
+          <div><dt>Dados</dt><dd>MySQL, Alembic, Redis</dd></div>
+          <div><dt>Testes</dt><dd>pytest, Vitest, Testing Library, Playwright</dd></div>
+          <div><dt>DevOps</dt><dd>Docker, GitHub Actions, Nginx, Linux, Prometheus, Grafana</dd></div>
+        </dl>
+        <div class="ways">
+          <h3>Segurança desde o início</h3>
+          <p>Autenticação, controle de acesso e os riscos do OWASP Top 10 entram no projeto desde o início.</p>
+          <h3>IA com revisão humana</h3>
+          <p>Desenvolvo com o Claude Code em um processo que eu mesmo defini. Escrevo a especificação, reviso qualidade e segurança e aprovo cada mudança antes de ela entrar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap about" id="sobre">
+      <img src="assets/img/rodrigo-cafe-680.webp" srcset="assets/img/rodrigo-cafe-400.webp 400w, assets/img/rodrigo-cafe-680.webp 680w" sizes="(max-width: 760px) 280px, 360px" width="680" height="850" loading="lazy" alt="Rodrigo Pedroso de camiseta branca e óculos escuros, tomando café em uma mesa ao ar livre">
+      <div>
+        <h2>De motorista de aplicativo a desenvolvedor</h2>
+        <p class="lead">Cheguei à tecnologia por uma transição de carreira.</p>
+        <p>Fui motorista de aplicativo por cinco anos, com mais de 20 mil viagens. Nesse período, concluí o Técnico em Informática para Internet no Senac.</p>
+        <p>Hoje tenho mais de três anos de experiência e curso Engenharia de Software na Estácio. Moro em São Paulo. Meu inglês é básico, e sigo estudando.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="wrap contact-in">
+        <div>
+          <h2>Vamos conversar</h2>
+          <p class="lead">Para falar de um projeto ou tirar uma dúvida técnica, escreva para mim.</p>
+        </div>
+        <div>
+          <a class="mail" href="mailto:rodrigo.pedroso@live.com?subject=Contato%20pelo%20portf%C3%B3lio">rodrigo.pedroso@live.com</a>
+          <ul class="links">
+            <li><a class="btn btn-band" href="https://wa.me/5511987618534?text=Ol%C3%A1%2C%20Rodrigo!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar."><span class="btn-t">WhatsApp</span><span class="btn-i" aria-hidden="true"><svg><use href="#out"/></svg><svg><use href="#out"/></svg></span></a></li>
+            <li><a class="btn btn-band" href="https://www.linkedin.com/in/rodrigo-pedros0/"><span class="btn-t">LinkedIn</span><span class="btn-i" aria-hidden="true"><svg><use href="#out"/></svg><svg><use href="#out"/></svg></span></a></li>
+            <li><a class="btn btn-band" href="https://github.com/R0drigo-Pedroso"><span class="btn-t">GitHub</span><span class="btn-i" aria-hidden="true"><svg><use href="#out"/></svg><svg><use href="#out"/></svg></span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot"><p>© 2026 Rodrigo Pedroso</p><a href="#inicio">Voltar ao início</a></footer>
 </body>
-
 </html>
